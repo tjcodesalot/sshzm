@@ -1,0 +1,93 @@
+/*
+ * Exported assets (referenced by stable id):
+ */
+
+.portfolio-desktop {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 0px;
+}
+.interests {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  gap: 48px;
+  height: fit-content;
+}
+.ich-liebe-reisen-und-leben {
+  position: absolute;
+  left: 826px;
+  top: 303px;
+  width: 691px;
+  height: 290px;
+}
+.header {
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 0px;
+  width: fit-content;
+}
+.header-actions {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  gap: 102px;
+  height: fit-content;
+}
+.navigation {
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 35px;
+  width: fit-content;
+  height: fit-content;
+}
+.ja-ich-bin-s {
+  position: absolute;
+  left: 8px;
+  top: 195px;
+  width: 162px;
+  height: 42px;
+}
+.zur-ck {
+  position: absolute;
+  left: 8px;
+  top: 144px;
+  width: 99px;
+  height: 42px;
+}
+.kontakt {
+  position: absolute;
+  left: 116px;
+  top: 43px;
+  width: 116px;
+  height: 42px;
+}
+.wordmark {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 0px;
+}
+.hzm {
+  position: absolute;
+  left: -8px;
+  top: -54px;
+  width: 1936px;
+  height: 671px;
+}
+.anime-erz-hlen-vielf-ltige-geschichten-und-er-ffnen-neue-welten-valorant-verbindet-strategie-und-teamplay {
+  position: absolute;
+  left: 980px;
+  top: 201px;
+  width: 940px;
+  height: 267px;
+}
